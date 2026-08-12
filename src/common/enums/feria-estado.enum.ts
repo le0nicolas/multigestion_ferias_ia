@@ -1,0 +1,6 @@
+export enum FeriaEstado {
+  PLANIFICADA = 'PLANIFICADA',
+  ACTIVA = 'ACTIVA',
+  FINALIZADA = 'FINALIZADA',
+  CANCELADA = 'CANCELADA',
+}
