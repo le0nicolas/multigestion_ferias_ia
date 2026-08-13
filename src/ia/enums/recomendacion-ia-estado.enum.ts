@@ -1,0 +1,6 @@
+export enum RecomendacionIaEstado {
+  PENDIENTE = 'PENDIENTE',
+  ACEPTADA = 'ACEPTADA',
+  MODIFICADA = 'MODIFICADA',
+  RECHAZADA = 'RECHAZADA',
+}

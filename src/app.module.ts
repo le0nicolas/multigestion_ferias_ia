@@ -11,7 +11,7 @@ import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { FeriantesModule } from './feriantes/feriantes.module';
 import { AuthModule } from './auth/auth.module';
-
+import { IaModule } from './ia/ia.module';
 @Module({
   imports: [
     ConfigModule.forRoot({
@@ -44,6 +44,7 @@ import { AuthModule } from './auth/auth.module';
     AsistenciasModule,
     IncidentesModule,
     FeriantesModule,
+    IaModule,
   ],
 
   controllers: [AppController],
